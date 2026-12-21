@@ -21,7 +21,7 @@ export type Tab = 'compo' | 'msgs' | 'agents'
 
 declare module 'claude-code' {
   interface PluginState {
-    'eljan-conso': {
+    'conso': {
       conso: Conso | null
       isBusy: boolean
       isOpen: boolean

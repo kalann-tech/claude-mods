@@ -3,12 +3,12 @@ import type { EngineInterface, Register, RenderNode } from 'claude-code'
 
 import type { AgentSeen, Conso, Detail, Part, Row, Tab } from '../types'
 
-const conso = atom({ plugin: 'eljan-conso', key: 'conso' } as const, null)
-const isBusy = atom({ plugin: 'eljan-conso', key: 'isBusy' } as const, false)
-const isOpen = atom({ plugin: 'eljan-conso', key: 'isOpen' } as const, false)
-const detail = atom({ plugin: 'eljan-conso', key: 'detail' } as const, null)
-const agents = atom({ plugin: 'eljan-conso', key: 'agents' } as const, {})
-const tab = atom({ plugin: 'eljan-conso', key: 'tab' } as const, 'compo' as Tab)
+const conso = atom({ plugin: 'conso', key: 'conso' } as const, null)
+const isBusy = atom({ plugin: 'conso', key: 'isBusy' } as const, false)
+const isOpen = atom({ plugin: 'conso', key: 'isOpen' } as const, false)
+const detail = atom({ plugin: 'conso', key: 'detail' } as const, null)
+const agents = atom({ plugin: 'conso', key: 'agents' } as const, {})
+const tab = atom({ plugin: 'conso', key: 'tab' } as const, 'compo' as Tab)
 
 // Palette from the validated mockup (artifact « Bandeau de consommation », v2).
 const C = {

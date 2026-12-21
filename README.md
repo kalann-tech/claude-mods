@@ -2,7 +2,7 @@
 
 Mods pour Claude Code, par kalann-tech.
 
-## eljan-conso — bandeau de consommation
+## conso — bandeau de consommation
 
 Un bandeau au-dessus de la zone de saisie, dans tous les projets, qui montre où en est le
 contexte de la session : tokens utilisés sur la fenêtre, jauge avec le repère de compaction
@@ -16,7 +16,7 @@ avec des conseils pour consommer moins. Le bandeau se met à jour à chaque fin 
 À l'invite d'une session Claude Code dans un terminal :
 
 ```
-/plugin install eljan-conso --marketplace kalann-tech/claude-mods
+/plugin install conso --marketplace kalann-tech/claude-mods
 ```
 
 Répondez `y` pour ajouter le catalogue, puis choisissez la portée (`user` pour tous vos projets).
@@ -24,7 +24,7 @@ Répondez `y` pour ajouter le catalogue, puis choisissez la portée (`user` pour
 Depuis un shell :
 
 ```
-claude plugin install eljan-conso --marketplace kalann-tech/claude-mods
+claude plugin install conso --marketplace kalann-tech/claude-mods
 ```
 
 Dans l'application de bureau, où `/plugin` ne fonctionne pas : cliquez sur + à côté de la zone

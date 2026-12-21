@@ -2,6 +2,6 @@
   "name": "mods-perso",
   "owner": { "name": "kalann-tech" },
   "plugins": [
-    { "name": "eljan-conso", "source": "./eljan-conso", "description": "Bandeau de consommation au-dessus de la saisie : contexte, coût estimé, Compacter, Effacer" }
+    { "name": "conso", "source": "./conso", "description": "Bandeau de consommation au-dessus de la saisie : contexte, coût estimé, Compacter, Effacer" }
   ]
 }
