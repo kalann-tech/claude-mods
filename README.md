@@ -29,3 +29,7 @@ claude plugin install conso --marketplace kalann-tech/claude-mods
 
 Dans l'application de bureau, où `/plugin` ne fonctionne pas : cliquez sur + à côté de la zone
 de saisie, puis Plugins, Add marketplace avec `kalann-tech/claude-mods`, puis Add plugin.
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE).

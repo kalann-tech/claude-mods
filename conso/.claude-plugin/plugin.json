@@ -2,5 +2,6 @@
   "name": "conso",
   "version": "0.1.0",
   "description": "Bandeau de consommation au-dessus de la saisie : contexte, coût estimé, Compacter, Effacer, rapport d’optimisation",
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }
